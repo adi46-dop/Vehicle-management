@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.VehicleManagement" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bar_color</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.VehicleManagement" parent="Base.Theme.VehicleManagement" />
+
+    <style name="ThinOutlineTextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">#3B82F6</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">1dp</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="hintTextAppearance">@style/FloatingLabelStyle</item>
+    </style>
+
+    <style name="FloatingLabelStyle" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@drawable/floating_label_color</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+
+</resources>

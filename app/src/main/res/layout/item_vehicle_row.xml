@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="1dp"
+    android:background="@android:color/white"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="10dp"> <!-- thin separator look -->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvModel"
+            android:text="Activa 125"  android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvBrand"
+            android:text="Honda"
+            android:textColor="#888888"
+            android:textSize="12sp"  android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvVehicleNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="KA 01 AA 0007" />
+
+    <TextView
+        android:id="@+id/tvFuelType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="Petrol" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvPurchaseYear"
+            android:text="2020"  android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvPurchaseDuration"
+            android:text="4 years 9 months"
+            android:textColor="#888888"
+            android:textSize="12sp"  android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme -->
+    <color name="primary_dark">#0C1B3A</color>
+    <color name="primary_dark_end">#162D58</color>
+    <color name="primary_blue">#007BFF</color>
+
+    <!-- Cards Background -->
+    <color name="card_vehicle_bg">#FFEDE6</color>
+    <color name="card_ev_bg">#E7FAF1</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_link_blue">#007BFF</color>
+
+    <!-- UI Elements -->
+    <color name="divider_gray">#E0E0E0</color>
+    <color name="filter_button_bg">#F2F2F2</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="status_bar_color">#162D58</color>
+</resources>
